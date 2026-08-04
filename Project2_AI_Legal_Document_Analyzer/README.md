@@ -1,5 +1,9 @@
 # ⚖️ AI Legal Document Analyzer
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-484sclfah4kwylhzsqpvcx.streamlit.app
+
 Helps lawyers summarize documents, extract clauses (risks / obligations),
 run semantic search across a document set, and get explainable answers
 (with cited source passages) to natural-language questions.
