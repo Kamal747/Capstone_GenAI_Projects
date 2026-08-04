@@ -1,5 +1,9 @@
 # 💬 Intelligent Customer Support Knowledge Assistant
 
+🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-gggyjefeonqwf2ae7lqnyz.streamlit.app
+
 A RAG-based chatbot that answers customer queries using an internal
 knowledge base — FAQs, manuals, and support tickets — with context-aware
 answers and multi-turn conversation memory.
