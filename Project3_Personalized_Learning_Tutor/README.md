@@ -1,4 +1,8 @@
-# 🎓 Project 3: Personalized Learning Tutor (Enhanced)
+# 🎓 Project 3: Personalized Learning Tutor
+
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-ineg4kyjnzre7jxyx3lsvg.streamlit.app
 
 An adaptive tutor that answers questions grounded in uploaded curriculum
 content, tailors explanations to a student's **per-topic** mastery level,
