@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# API Keys & Secrets — NEVER commit!
+.env
+.env.local
+secrets.toml
+.streamlit/secrets.toml
+*.key
+
+# Uploaded documents
+uploads/
+documents/
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.rtf
+*.png
+*.jpg
+*.jpeg
+
+# EasyOCR & model cache
+.EasyOCR/
+sentence_transformers_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+*.bak

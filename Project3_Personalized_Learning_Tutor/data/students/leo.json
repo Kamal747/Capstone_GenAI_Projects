@@ -1,0 +1,33 @@
+{
+  "student_name": "Leo",
+  "topic_mastery": {
+    "General": {
+      "difficulty": "Beginner",
+      "attempts": 0,
+      "correct_pct_history": []
+    },
+    "Python": {
+      "difficulty": "Advanced",
+      "attempts": 2,
+      "correct_pct_history": [
+        80.0,
+        100.0
+      ]
+    },
+    "Photosynthesis": {
+      "difficulty": "Intermediate",
+      "attempts": 1,
+      "correct_pct_history": [
+        100.0
+      ]
+    }
+  },
+  "flags": [
+    {
+      "topic": "Python",
+      "question": "what is python",
+      "note": "python",
+      "timestamp": "2026-08-05T12:32:32"
+    }
+  ]
+}
