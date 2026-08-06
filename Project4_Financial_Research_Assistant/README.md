@@ -1,5 +1,9 @@
 # 📊 Project 4: Financial Research Assistant
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-lumbp4e9famgke6rwpkhf8.streamlit.app
+
 An **agent-powered** research assistant for analyzing financial filings
 (10-K, 10-Q), earnings call transcripts, and news articles. Unlike a plain
 RAG chatbot with one fixed retrieve-then-answer pipeline, this project uses
