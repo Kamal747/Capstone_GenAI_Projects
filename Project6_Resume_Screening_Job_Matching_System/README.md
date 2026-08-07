@@ -1,5 +1,9 @@
 # 🧑‍💼 Project 6: Resume Screening & Job Matching System
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-ed6ppxwadudqxnmtfve8tt.streamlit.app
+
 An ATS-style tool that matches candidates to a job description using
 **semantic understanding** rather than keyword matching, then generates
 structured, actionable AI feedback for each candidate — built to reflect
