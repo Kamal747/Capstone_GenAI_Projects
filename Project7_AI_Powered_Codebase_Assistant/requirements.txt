@@ -1,0 +1,9 @@
+streamlit>=1.36.0
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-community
+langchain-groq
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+tiktoken>=0.7.0
