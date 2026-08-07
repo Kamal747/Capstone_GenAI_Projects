@@ -1,5 +1,9 @@
 # 🧑‍💻 Project 7: AI-Powered Codebase Assistant
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-wluk8bnqy8tpfquhbzai24.streamlit.app
+
 Helps developers understand large repositories through code-aware RAG:
 semantic Q&A grounded in the actual codebase, precise function-level
 search, and debug suggestions grounded in the relevant code rather than
