@@ -1,5 +1,9 @@
 # 🩺 Project 5: Healthcare Clinical Decision Support (Non-diagnostic)
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-dwfemhcks3ty2rbaqejtur.streamlit.app
+
 Helps clinicians retrieve relevant research papers and clinical guidelines,
 and get **evidence-backed, citation-grounded** answers. This is explicitly
 a **non-diagnostic** tool — it does not diagnose patients, recommend
