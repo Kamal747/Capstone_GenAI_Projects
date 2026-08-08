@@ -1,5 +1,9 @@
 # 🛍️ Project 8: E-commerce Product Recommendation + Q&A Assistant
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-yvjk5rw4blpyhxc2hgdtxz.streamlit.app
+
 An AI-powered shopping assistant that recommends products, answers
 customer questions, compares products, and provides review-based insights
 using RAG and semantic search — built to respond the way a real shopping
