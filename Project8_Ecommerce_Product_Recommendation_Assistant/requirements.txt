@@ -1,0 +1,8 @@
+streamlit>=1.36.0
+langchain-core
+langchain-chroma
+langchain-huggingface
+langchain-groq
+chromadb>=0.5.5
+sentence-transformers>=3.0.0
+pandas>=2.0.0
