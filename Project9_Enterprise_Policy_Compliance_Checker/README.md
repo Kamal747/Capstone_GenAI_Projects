@@ -1,5 +1,9 @@
 # 📏 Project 9: Enterprise Policy Compliance Checker
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-j8fxrfgfq7xgc24mdkvqgf.streamlit.app
+
 Checks a submitted document (contract, procedure, SOP, vendor agreement,
 etc.) **section-by-section** against a company's ingested policies and
 regulations, producing a weighted compliance score, a highlighted list of
