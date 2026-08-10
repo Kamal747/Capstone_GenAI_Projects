@@ -1,5 +1,9 @@
 # 📰 Project 10: News Intelligence & Misinformation Detector
 
+## 🌐 Live Demo
+
+🔗 https://capstonegenaiprojects-gadkyzzf9rruq5xzoqj9zc.streamlit.app
+
 Analyzes news articles for bias, credibility signals, and cross-source
 consistency using RAG over a multi-source article corpus — built as an
 analysis **aid**, not a truth-arbitration engine.
